@@ -1,0 +1,8 @@
+streamlit
+requests
+SpeechRecognition
+gTTS
+python-dotenv
+google-genai
+audio-recorder-streamlit
+Pillow
